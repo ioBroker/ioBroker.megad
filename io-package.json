@@ -29,6 +29,7 @@
         },
         "platform":                 "Javascript/Node.js",
         "mode":                     "daemon",
+        "declareUsedResources":     true,
         "loglevel":                 "info",
         "tier": 2,
         "icon":                     "megad.png",
