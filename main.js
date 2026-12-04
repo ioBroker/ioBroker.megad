@@ -23,6 +23,7 @@
 
 var utils = require('@iobroker/adapter-core'); // Get common adapter utils
 var http   = require('node:http');
+var registerUsedResource = require('./lib/usedResources').registerUsedResource;
 var server =  null;
 var ports  = {};
 var askInternalTemp = false;
@@ -1696,7 +1697,9 @@ function main() {
                 if (parseInt(port, 10) !== adapter.config.port && !adapter.config.findNextPort) {
                     adapter.log.warn('port ' + adapter.config.port + ' already in use');
                 } else {
-                    server.listen(port);
+                    server.listen(port, function () {
+                        registerUsedResource(adapter, 'tcpPort', {port: parseInt(port, 10)}).catch(function () {});
+                    });
                     adapter.log.info('http server listening on port ' + port);
                 }
             });
