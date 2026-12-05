@@ -1,5 +1,4 @@
-var expect = require('chai').expect;
-var setup  = require(__dirname + '/lib/setup');
+var setup  = require('@iobroker/legacy-testing');
 var megad  = require(__dirname + '/lib/megaSimulator');
 
 var objects = null;
@@ -53,7 +52,7 @@ describe('Test MegaD', function() {
         this.timeout(600000); // because of first install from npm
 
         setup.setupController(async function () {
-            var config = setup.getAdapterConfig();
+            var config = await setup.getAdapterConfig();
             // enable adapter
             config.common.enabled  = true;
             config.common.loglevel = 'debug';

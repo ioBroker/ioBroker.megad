@@ -16,7 +16,7 @@
     "url": "https://github.com/ioBroker/ioBroker.megad"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^1.0.3"
+    "@iobroker/adapter-core": "^3.4.3"
   },
   "devDependencies": {
     "grunt": "^1.0.1",
@@ -24,9 +24,8 @@
     "grunt-contrib-jshint": "^1.1.0",
     "grunt-jscs": "^3.0.1",
     "grunt-http": "^2.2.0",
-    "mocha": "^4.1.0",
-    "chai": "^4.1.2",
-    "keypress": "*"
+    "keypress": "*",
+    "@iobroker/legacy-testing": "^4.0.2"
   },
   "bugs": {
     "url": "https://github.com/ioBroker/ioBroker.megad/issues"
