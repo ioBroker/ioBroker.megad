@@ -1,8 +1,21 @@
 {
     "common": {
         "name":                     "megad",
-        "version":                  "1.3.0",
+        "version":                  "1.4.0",
         "news": {
+            "1.4.0": {
+                "en":               "The used port is reported to js-controller 8, which warns when a port is used twice\nThe adapter starts again with current js-controller versions and no longer deletes the state info.connection",
+                "de":               "Der benutzte Port wird an js-controller 8 gemeldet, der warnt, wenn ein Port doppelt benutzt wird\nDer Adapter startet wieder mit aktuellen js-controller-Versionen und löscht den State info.connection nicht mehr",
+                "ru":               "Об используемом порте сообщается в js-controller 8, который предупреждает, если порт используется дважды\nАдаптер снова запускается с текущими версиями js-controller и больше не удаляет состояние info.connection",
+                "pt":               "A porta usada é relatada ao js-controller 8, que avisa quando uma porta é usada duas vezes\nO adaptador volta a iniciar com as versões atuais do js-controller e não exclui mais o estado info.connection",
+                "nl":               "De gebruikte poort wordt gerapporteerd aan js-controller 8, die waarschuwt wanneer een poort twee keer wordt gebruikt\nDe adapter start opnieuw met de huidige versies van de js-controller en verwijdert niet langer de status info.connection",
+                "fr":               "Le port utilisé est signalé à js-controller 8, qui avertit en cas de double utilisation\nL'adaptateur démarre de nouveau avec les versions actuelles de js-controller et ne supprime plus l'état info.connection",
+                "it":               "La porta usata viene segnalata a js-controller 8, che avvisa quando una porta viene usata due volte\nL'adattatore si avvia di nuovo con le versioni attuali di js-controller e non elimina più lo stato info.connection",
+                "es":               "El puerto utilizado se envía al js-controller 8, que avisa cuando un puerto se usa dos veces\nEl adaptador vuelve a arrancar con las versiones actuales de js-controller y ya no elimina el estado info.connection",
+                "pl":               "Używany port jest zgłaszany do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie\nAdapter uruchamia się ponownie z aktualnymi wersjami js-controller i nie usuwa już stanu info.connection",
+                "uk":               "Використовуваний порт повідомляється js-controller 8, який попереджає, коли порт використовується двічі\nАдаптер знову запускається з поточних версій js-контролера і більше не видаляє стан info.connection",
+                "zh-cn":            "已使用的端口会报告给 js-controller 8，当一个端口被使用两次时，它会发出警告\n适配器使用当前的 js-controller 版本再次启动，不再删除状态 info.connection"
+            },
             "1.2.2": {
                 "en":               "Removed support DHT11 sensors\nAdded hysteresis function (ADC ports and DS18B20 sensors)\nDeleted team tget (request for internal temperature sensor value) is not yet done\nAdded the ability to Smooth to control smooth speed PWM control.",
                 "de":               "Removed support DHT11 sensors\nAdded hysteresis function (ADC ports and DS18B20 sensors)\nDeleted team tget (request for internal temperature sensor value) is not yet done\nAdded the ability to Smooth to control smooth speed PWM control.",
