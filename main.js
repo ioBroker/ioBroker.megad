@@ -109,6 +109,10 @@ adapter.on('message', function (obj) {
 });
 
 function processMessages(ignore) {
+    // js-controller has no message queue to poll any more, the messages come with the 'message' event
+    if (typeof adapter.getMessage !== 'function') {
+        return;
+    }
     adapter.getMessage(function (err, obj) {
         if (obj) {
             if (!ignore && obj && obj.command === 'send') processMessage(obj.message);
@@ -1649,6 +1653,10 @@ function syncObjects() {
 
         // Delete old
         for (j = 0; j < _states.length; j++) {
+            // the states of the instance (info.connection) are not ports
+            if (_states[j]._id.startsWith(adapter.namespace + '.info.')) {
+                continue;
+            }
             found = false;
             for (i = 0; i < newObjects.length; i++) {
                 if (newObjects[i]._id === _states[j]._id) {

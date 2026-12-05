@@ -122,6 +122,7 @@ ioBrokerЗначение = MegaЗначение * Множитель + Сдви�
 ## Changelog
 ### **WORK IN PROGRESS**
 * (@GermanBluefox) The used port is reported to js-controller 8, which warns when a port is used twice
+* (@GermanBluefox) The adapter starts again with current js-controller versions and no longer deletes the state info.connection
 
 ### 1.3.0 (2017-11-23)
 * (ausHaus) Removed support DHT11 sensors
